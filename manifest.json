@@ -1,0 +1,35 @@
+{
+  "contract": 2,
+  "identity": {
+    "name": "@absolutejs/angular-check",
+    "category": "tooling",
+    "tagline": "Check Angular templates and TypeScript projects with Bun",
+    "description": "Type-check Angular projects on Bun's native TypeScript checker: ngc's output, faster on Angular 22.2 and newer.",
+    "docsUrl": "https://github.com/absolutejs/angular-check"
+  },
+  "discovery": {
+    "intents": ["check Angular templates and TypeScript projects with Bun"],
+    "keywords": ["tooling", "angular", "check"]
+  },
+  "integration": {
+    "mode": "code-first",
+    "description": "Run the angular-check command from the project directory."
+  },
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "wiring": [],
+  "requires": {
+    "peers": [
+      {
+        "name": "@angular/compiler-cli",
+        "range": ">=22.2.0 <23.0.0"
+      },
+      {
+        "name": "typescript",
+        "range": ">=5.9.0"
+      }
+    ]
+  }
+}
