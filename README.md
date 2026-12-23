@@ -105,6 +105,15 @@ vault, which takes the other path, the two take about the same time.
   doesn't promise to keep. `angular-check` tests for each one and leaves the project to `ngc` when
   one is missing, so a new Angular release can make it slower until it's supported, never wrong.
 
+## Failures and exit codes
+
+angular-check never reports a project as clean when it couldn't check it. It
+exits 0 with no errors and non-zero with type errors; 2 when the tsconfig
+isn't found; and 3 when the check couldn't run (for example
+`@angular/compiler-cli` isn't installed), printing "NOT type-checked" and
+why. When the compiler is one it can't drive, it runs `ngc` itself and
+passes on ngc's exit code. As a developer tool it records no runtime health.
+
 ## License
 
 MIT
